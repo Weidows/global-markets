@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T21:15:35.974+08:00",
+  "generatedAt": "2026-12-07T05:46:29.985+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
   },
   "counts": {
     "total": 52,
-    "up": 15,
-    "down": 37,
+    "up": 14,
+    "down": 38,
     "flat": 0
   },
   "stats": {
@@ -19,7 +19,7 @@
       "code": "FISAULMU",
       "pct": 2.06
     },
-    "avgPct": -0.88
+    "avgPct": -0.903
   },
   "quotes": [
     {
@@ -224,10 +224,10 @@
       "code": "NZ50",
       "market": "100",
       "name": "新西兰50",
-      "price": 14125.04,
-      "change": 65.33,
-      "pct": 0.46,
-      "quoteTime": "2026-12-04T11:45:34.000+08:00"
+      "price": 14019.69,
+      "change": -105.35,
+      "pct": -0.75,
+      "quoteTime": "2026-12-07T05:25:29.000+08:00"
     },
     {
       "code": "FTSE",
