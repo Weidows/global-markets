@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T02:51:54.084+08:00",
+  "generatedAt": "2026-12-17T08:53:12.526+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
   },
   "counts": {
-    "total": 52,
-    "up": 20,
-    "down": 31,
-    "flat": 1
+    "total": 51,
+    "up": 18,
+    "down": 28,
+    "flat": 5
   },
   "stats": {
     "worst": {
@@ -16,65 +16,56 @@
       "pct": -1.46
     },
     "best": {
-      "code": "TWII",
-      "pct": 2.12
+      "code": "KOSPI200",
+      "pct": 2.32
     },
-    "avgPct": -0.129
+    "avgPct": -0.064
   },
   "quotes": [
     {
       "code": "000001",
       "market": "1",
       "name": "上证指数",
-      "price": 3622.14,
-      "change": -5.42,
-      "pct": -0.15,
-      "quoteTime": "2026-12-16T16:11:57.000+08:00"
+      "price": 3622.11,
+      "change": -0.03,
+      "pct": 0,
+      "quoteTime": "2026-12-17T08:53:09.000+08:00"
     },
     {
       "code": "399001",
       "market": "0",
       "name": "深证成指",
       "price": 10806.19,
-      "change": 34.32,
-      "pct": 0.32,
-      "quoteTime": "2026-12-16T16:12:03.000+08:00"
+      "change": 0,
+      "pct": 0,
+      "quoteTime": "2026-12-17T08:53:00.000+08:00"
     },
     {
       "code": "399006",
       "market": "0",
       "name": "创业板指",
       "price": 2359.21,
-      "change": 30.05,
-      "pct": 1.29,
-      "quoteTime": "2026-12-16T16:11:30.000+08:00"
+      "change": 0,
+      "pct": 0,
+      "quoteTime": "2026-12-17T08:52:15.000+08:00"
     },
     {
       "code": "000300",
       "market": "1",
       "name": "沪深300",
       "price": 3995.2,
-      "change": 3.87,
-      "pct": 0.1,
-      "quoteTime": "2026-12-16T16:11:39.000+08:00"
+      "change": 0,
+      "pct": 0,
+      "quoteTime": "2026-12-17T08:53:09.000+08:00"
     },
     {
       "code": "000688",
       "market": "1",
       "name": "科创50",
       "price": 1343.79,
-      "change": -0.01,
+      "change": 0,
       "pct": 0,
-      "quoteTime": "2026-12-16T16:11:39.000+08:00"
-    },
-    {
-      "code": "899050",
-      "market": "0",
-      "name": "北证50",
-      "price": 827.72,
-      "change": 3.17,
-      "pct": 0.38,
-      "quoteTime": "2026-12-16T15:32:05.000+08:00"
+      "quoteTime": "2026-12-17T08:53:09.000+08:00"
     },
     {
       "code": "HSI",
@@ -107,28 +98,28 @@
       "code": "N225",
       "market": "100",
       "name": "日经225",
-      "price": 58033.11,
-      "change": -165.1,
-      "pct": -0.28,
-      "quoteTime": "2026-12-16T14:30:00.000+08:00"
+      "price": 58979.32,
+      "change": 946.21,
+      "pct": 1.63,
+      "quoteTime": "2026-12-17T08:52:33.000+08:00"
     },
     {
       "code": "KS11",
       "market": "100",
       "name": "韩国KOSPI",
-      "price": 5039.69,
-      "change": 29.65,
-      "pct": 0.59,
-      "quoteTime": "2026-12-16T14:29:59.000+08:00"
+      "price": 5145.61,
+      "change": 105.92,
+      "pct": 2.1,
+      "quoteTime": "2026-12-17T08:53:10.000+08:00"
     },
     {
       "code": "KOSPI200",
       "market": "100",
       "name": "韩国KOSPI200",
-      "price": 771.85,
-      "change": 5.98,
-      "pct": 0.78,
-      "quoteTime": "2026-12-16T14:29:59.000+08:00"
+      "price": 789.73,
+      "change": 17.88,
+      "pct": 2.32,
+      "quoteTime": "2026-12-17T08:53:08.000+08:00"
     },
     {
       "code": "STI",
@@ -164,7 +155,7 @@
       "price": 1657.6,
       "change": -1.58,
       "pct": -0.1,
-      "quoteTime": "2026-12-16T15:45:00.000+08:00"
+      "quoteTime": "2026-12-16T15:59:59.000+08:00"
     },
     {
       "code": "KLSE",
@@ -215,19 +206,19 @@
       "code": "AS51",
       "market": "100",
       "name": "澳大利亚标普200",
-      "price": 8721.8,
-      "change": -116.5,
-      "pct": -1.32,
-      "quoteTime": "2026-12-16T12:59:45.000+08:00"
+      "price": 8737.1,
+      "change": 15.3,
+      "pct": 0.18,
+      "quoteTime": "2026-12-17T08:52:44.000+08:00"
     },
     {
       "code": "NZ50",
       "market": "100",
       "name": "新西兰50",
-      "price": 14201.7,
-      "change": -26.38,
-      "pct": -0.19,
-      "quoteTime": "2026-12-16T11:45:15.000+08:00"
+      "price": 14158.9,
+      "change": -42.8,
+      "pct": -0.3,
+      "quoteTime": "2026-12-17T08:32:52.000+08:00"
     },
     {
       "code": "FTSE",
@@ -422,64 +413,64 @@
       "code": "DJIA",
       "market": "100",
       "name": "道琼斯",
-      "price": 48046.47,
-      "change": 332.96,
-      "pct": 0.7,
-      "quoteTime": "2026-12-17T02:51:46.000+08:00"
+      "price": 47916.42,
+      "change": 202.91,
+      "pct": 0.43,
+      "quoteTime": "2026-12-17T04:59:59.000+08:00"
     },
     {
       "code": "NDX",
       "market": "100",
       "name": "纳斯达克",
-      "price": 23483.37,
-      "change": 376.94,
-      "pct": 1.63,
-      "quoteTime": "2026-12-17T02:51:53.000+08:00"
+      "price": 23448.5,
+      "change": 342.07,
+      "pct": 1.48,
+      "quoteTime": "2026-12-17T05:00:00.000+08:00"
     },
     {
       "code": "SPX",
       "market": "100",
       "name": "标普500",
-      "price": 6983.77,
-      "change": 90.31,
-      "pct": 1.31,
-      "quoteTime": "2026-12-17T02:51:48.000+08:00"
+      "price": 6974.08,
+      "change": 80.62,
+      "pct": 1.17,
+      "quoteTime": "2026-12-17T04:59:59.000+08:00"
     },
     {
       "code": "NDX100",
       "market": "100",
       "name": "纳斯达克100",
-      "price": 26266.48,
-      "change": 538,
-      "pct": 2.09,
-      "quoteTime": "2026-12-17T02:51:53.000+08:00"
+      "price": 26252.68,
+      "change": 524.2,
+      "pct": 2.04,
+      "quoteTime": "2026-12-17T05:00:00.000+08:00"
     },
     {
       "code": "TSX",
       "market": "100",
       "name": "加拿大S&P/TSX",
-      "price": 34296.66,
-      "change": 75.76,
-      "pct": 0.22,
-      "quoteTime": "2026-12-17T02:51:46.000+08:00"
+      "price": 34241.1,
+      "change": 20.2,
+      "pct": 0.06,
+      "quoteTime": "2026-12-17T04:59:46.000+08:00"
     },
     {
       "code": "BVSP",
       "market": "100",
       "name": "巴西BOVESPA",
-      "price": 162876.92,
-      "change": 410.92,
-      "pct": 0.25,
-      "quoteTime": "2026-12-17T02:36:31.000+08:00"
+      "price": 163610,
+      "change": 1144,
+      "pct": 0.7,
+      "quoteTime": "2026-12-17T04:55:31.000+08:00"
     },
     {
       "code": "MXX",
       "market": "100",
       "name": "墨西哥BOLSA",
-      "price": 67879.39,
-      "change": -233.8,
-      "pct": -0.34,
-      "quoteTime": "2026-12-17T02:51:50.000+08:00"
+      "price": 67429,
+      "change": -684.19,
+      "pct": -1,
+      "quoteTime": "2026-12-17T04:59:59.000+08:00"
     },
     {
       "code": "FISAULMU",
