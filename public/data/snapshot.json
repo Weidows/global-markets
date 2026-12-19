@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:51:36.514+08:00",
+  "generatedAt": "2026-12-19T15:45:08.366+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
@@ -19,7 +19,7 @@
       "code": "JKSE",
       "pct": 2.57
     },
-    "avgPct": 0.574
+    "avgPct": 0.575
   },
   "quotes": [
     {
@@ -161,10 +161,10 @@
       "code": "VNINDEX",
       "market": "100",
       "name": "越南胡志明",
-      "price": 1644.26,
-      "change": -4.37,
-      "pct": -0.27,
-      "quoteTime": "2026-12-18T15:45:05.000+08:00"
+      "price": 1643.33,
+      "change": -5.3,
+      "pct": -0.32,
+      "quoteTime": "2026-12-18T15:59:59.000+08:00"
     },
     {
       "code": "KLSE",
@@ -332,10 +332,10 @@
       "code": "OSEBX",
       "market": "100",
       "name": "挪威OSEBX",
-      "price": 2103.41,
-      "change": 27.15,
+      "price": 2103.42,
+      "change": 27.16,
       "pct": 1.31,
-      "quoteTime": "2026-12-18T23:25:31.000+08:00"
+      "quoteTime": "2026-12-18T23:25:59.000+08:00"
     },
     {
       "code": "OMXC20",
@@ -476,9 +476,9 @@
       "code": "MXX",
       "market": "100",
       "name": "墨西哥BOLSA",
-      "price": 69761.84,
-      "change": 1563.41,
-      "pct": 2.29,
+      "price": 69837.42,
+      "change": 1638.99,
+      "pct": 2.4,
       "quoteTime": "2026-12-19T04:59:59.000+08:00"
     },
     {
