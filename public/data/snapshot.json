@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:32:33.848+08:00",
+  "generatedAt": "2026-12-26T03:43:41.459+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
@@ -19,7 +19,7 @@
       "code": "TWII",
       "pct": 2.06
     },
-    "avgPct": 0.2
+    "avgPct": 0.202
   },
   "quotes": [
     {
@@ -305,10 +305,10 @@
       "code": "RTS",
       "market": "100",
       "name": "俄罗斯RTS",
-      "price": 847.3,
-      "change": 9.85,
-      "pct": 1.18,
-      "quoteTime": "2026-12-25T21:32:15.000+08:00"
+      "price": 848.24,
+      "change": 10.79,
+      "pct": 1.29,
+      "quoteTime": "2026-12-25T23:49:58.000+08:00"
     },
     {
       "code": "WIG",
