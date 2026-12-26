@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:52:37.154+08:00",
+  "generatedAt": "2026-12-26T13:39:52.084+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
@@ -19,7 +19,7 @@
       "code": "TWII",
       "pct": 2.06
     },
-    "avgPct": 0.202
+    "avgPct": 0.201
   },
   "quotes": [
     {
@@ -161,10 +161,10 @@
       "code": "VNINDEX",
       "market": "100",
       "name": "越南胡志明",
-      "price": 1573.68,
-      "change": 2.57,
-      "pct": 0.16,
-      "quoteTime": "2026-12-25T15:45:05.000+08:00"
+      "price": 1573.14,
+      "change": 2.03,
+      "pct": 0.13,
+      "quoteTime": "2026-12-25T15:59:59.000+08:00"
     },
     {
       "code": "KLSE",
