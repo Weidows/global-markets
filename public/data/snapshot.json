@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T16:03:36.710+08:00",
+  "generatedAt": "2027-01-02T00:36:24.174+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
   },
   "counts": {
     "total": 52,
-    "up": 29,
-    "down": 22,
+    "up": 28,
+    "down": 23,
     "flat": 1
   },
   "stats": {
@@ -19,7 +19,7 @@
       "code": "899050",
       "pct": 2.43
     },
-    "avgPct": 0.08
+    "avgPct": 0.076
   },
   "quotes": [
     {
@@ -188,10 +188,10 @@
       "code": "SENSEX",
       "market": "100",
       "name": "印度孟买SENSEX",
-      "price": 82328.73,
-      "change": 79.54,
-      "pct": 0.1,
-      "quoteTime": "2027-01-01T15:48:30.000+08:00"
+      "price": 82154.55,
+      "change": -94.64,
+      "pct": -0.12,
+      "quoteTime": "2027-01-01T17:59:58.000+08:00"
     },
     {
       "code": "KSE100",
