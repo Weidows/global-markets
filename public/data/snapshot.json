@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:17:51.022+08:00",
+  "generatedAt": "2027-01-01T16:03:36.710+08:00",
   "source": {
     "name": "东方财富",
     "url": "https://quote.eastmoney.com/center/gridlist.html#global_index"
@@ -19,7 +19,7 @@
       "code": "899050",
       "pct": 2.43
     },
-    "avgPct": 0.088
+    "avgPct": 0.08
   },
   "quotes": [
     {
@@ -188,19 +188,19 @@
       "code": "SENSEX",
       "market": "100",
       "name": "印度孟买SENSEX",
-      "price": 82249.19,
-      "change": 702.77,
-      "pct": 0.86,
-      "quoteTime": "2026-12-31T17:59:59.000+08:00"
+      "price": 82328.73,
+      "change": 79.54,
+      "pct": 0.1,
+      "quoteTime": "2027-01-01T15:48:30.000+08:00"
     },
     {
       "code": "KSE100",
       "market": "100",
       "name": "巴基斯坦卡拉奇",
-      "price": 167574.73,
-      "change": 586.01,
-      "pct": 0.35,
-      "quoteTime": "2026-12-31T16:35:00.000+08:00"
+      "price": 168724.74,
+      "change": 1150.01,
+      "pct": 0.69,
+      "quoteTime": "2027-01-01T14:59:00.000+08:00"
     },
     {
       "code": "CSEALL",
